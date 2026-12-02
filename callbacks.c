@@ -1933,9 +1933,7 @@ void on_combo_alunos_changed( GtkWidget *widget, gpointer user_data ) {
    if ( via_codigo ) {
       selecionar_combo_status( ctx );
       freq->foc_cmb_alunos = ativo;
-      {
-         return;
-      }
+      return;
    }
 
    gboolean modo_por_aluno = gtk_toggle_button_get_active( GTK_TOGGLE_BUTTON( freq->chk_por_aluno ) );

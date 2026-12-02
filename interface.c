@@ -757,15 +757,14 @@ void atualizar_dados_e_alunos_ativos( AppContext *ctx ) {
    }
 
    int limite = ( dados->qtd_alunos_total < 0 ) ? 0 : dados->qtd_alunos_total;
-
    int foco = obter_foco_inicial( limite, ctx );
+   freq->foc_cmb_alunos = foco;
 
-   popular_combo_box_generico( freq->cmb_alunos, diario->fichas, limite, foco,
-                               freq->hdl_cmb_alunos, mapear_alunos );
+   popular_combo_box_generico( freq->cmb_alunos, diario->fichas, limite, foco, freq->hdl_cmb_alunos, mapear_alunos );
    renderizar_combo_box_ellipsize( freq->cmb_alunos, 30 );
 
-   popular_combo_box_generico( atip->cmb_alunos, diario->fichas, limite, foco,
-                               atip->hdl_cmb_alunos, mapear_alunos );
+   // O modelo já está populado; apenas atualiza a seleção do segundo combo
+   gtk_combo_box_set_active( GTK_COMBO_BOX( atip->cmb_alunos ), foco );
    renderizar_combo_box_ellipsize( atip->cmb_alunos, 25 );
 
    // ========================================================================

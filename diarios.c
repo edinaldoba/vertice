@@ -1104,6 +1104,7 @@ void renderizar_frequencia_modo_por_aluno( AppContext *ctx ) {
    InterfaceFrequencia *freq = &ctx->diario.frequencia;
 
    int idx_aluno = gtk_combo_box_get_active( GTK_COMBO_BOX( freq->cmb_alunos ) );
+   // int idx_aluno = freq->foc_cmb_alunos;
    if ( idx_aluno < 0 || idx_aluno >= ctx->dados.qtd_alunos_total ) {
       return;
    }

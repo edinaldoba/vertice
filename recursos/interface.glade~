@@ -2605,13 +2605,13 @@
                                             <property name="can-focus">False</property>
                                             <property name="active">0</property>
                                             <items>
-                                              <item translatable="yes">Primeiro Ano</item>
-                                              <item translatable="yes">Segundo Ano</item>
-                                              <item translatable="yes">Terceiro Ano</item>
-                                              <item translatable="yes">Sexto Ano</item>
-                                              <item translatable="yes">Sétimo Ano</item>
-                                              <item translatable="yes">Oitavo Ano</item>
-                                              <item translatable="yes">Nono Ano</item>
+                                              <item translatable="yes">1º Ano (Azul Professor)</item>
+                                              <item translatable="yes">2º Ano (Verde Escola)</item>
+                                              <item translatable="yes">3º Ano (Vinho Destaque)</item>
+                                              <item translatable="yes">6º Ano (Laranja Cobre)</item>
+                                              <item translatable="yes">7º Ano (Turquesa Oceano)</item>
+                                              <item translatable="yes">8º Ano (Roxo Ametista)</item>
+                                              <item translatable="yes">9º Ano (Grafite Ardosia)</item>
                                             </items>
                                           </object>
                                           <packing>
